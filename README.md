@@ -1,5 +1,5 @@
-</div>
-  <header>
+
+ <header>
     <h1>DIGITAL GAMING</h1>
     <p>Welcome to DIGITAL GAMING! We bring you the latest PC and console games with fast delivery and unbeatable deals.</p>
   </header>
@@ -15,9 +15,6 @@
     <p>Follow me on Instagram: <a href="https://www.instagram.com/shadow_eagles12?igsh=b3R3amZyb2dkNG13&utm_source=qr" target="_blank">@shadow_eagles12</a></p>
   </section>
 
-</body>
-</html>
-<!DOCTYPE html>
 <html>
 <head>
 </head>
@@ -34,6 +31,7 @@
      <h3>Cricket 26</h3>
   <img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/03e5e566-eadd-4907-b9e1-00305ddd9a8f" />
     <p>Price: <b>PKR 7,500</b></p>
+     <p style="color: green; font-weight: bold;">AVAILABLE</p>
     <a href="https://wa.me/923292417779?text=Hi%20I%20want%20to%20buy%20Cricket%2026"
        target="_blank"
        style="background:#25D366; color:white; padding:10px 22px;
@@ -47,6 +45,7 @@
     <h3>Minecraft</h3>
     <img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/e30cd732-e928-4c20-a771-e906ea31bed8" />
     <p>Price: <b>PKR 3,500</b></p>
+     <p style="color: green; font-weight: bold;">AVAILABLE</p>
     <a href="https://wa.me/923292417779?text=Hi%20I%20want%20to%20buy%20Minecraft"
        target="_blank"
        style="background:#25D366; color:white; padding:10px 22px;
@@ -60,6 +59,7 @@
     <h3>FC 26 </h3>
     <img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/6b2d88a6-a8f3-48a3-8d0c-577642efd7bd" />
     <p>Price: <b>PKR 4,500</b></p>
+     <p style="color: green; font-weight: bold;">AVAILABLE</p>
     <a href="https://wa.me/923292417779?text=Hi%20I%20want%20to%20buy%20FC 26"
        target="_blank"
        style="background:#25D366; color:white; padding:10px 22px;
@@ -73,6 +73,7 @@
     <h3>WW 2K 25 </h3>
     <img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/7a241228-0370-4454-9885-07d9f06dcce7" />
     <p>Price: <b>PKR 5,000</b></p>
+     <p style="color: green; font-weight: bold;">AVAILABLE</p>
     <a href="https://wa.me/923292417779?text=Hi%20I%20want%20to%20buy%20WW 2K 25"
        target="_blank"
        style="background:#25D366; color:white; padding:10px 22px;
@@ -86,6 +87,7 @@
     <h3>F1 25 </h3>
     <img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/a694d93e-9c2b-48f4-b2c2-7f92b815db08" />
     <p>Price: <b>PKR 3,500</b></p>
+    <p style="color: red; font-weight: bold;">SOLD OUT</p>
     <a href="https://wa.me/923292417779?text=Hi%20I%20want%20to%20buy%20F1 25"
        target="_blank"
        style="background:#25D366; color:white; padding:10px 22px;
@@ -99,6 +101,7 @@
     <h3>FNAF 2 </h3>
     <img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/a595dc32-808e-48c7-8555-fb9e6f613e6a" />
     <p>Price: <b>PKR 1,300</b></p>
+    <p style="color: green; font-weight: bold;">AVAILABLE</p>
     <a href="https://wa.me/923292417779?text=Hi%20I%20want%20to%20buy%20FNAF"
        target="_blank"
        style="background:#25D366; color:white; padding:10px 22px;
@@ -107,16 +110,6 @@
     </a>
   </div>
 
-    
-  </a>
-</div>  
-  </a>
-</div>
-<div id="home"></div>
-<div id="games"></div>
-<div id="support"></div>
-<div id="contact"></div>
-</div>
 
 <!-- PAYMENT -->
 <div style="padding:20px; background:#111;">
