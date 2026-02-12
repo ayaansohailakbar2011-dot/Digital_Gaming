@@ -1,15 +1,3 @@
-<div id="menuBtn" onclick="toggleSidebar()">☰</div>
-
-<!-- Sidebar -->
-<div id="sidebar">
-  <h2>🎮 Menu</h2>
-
-  <input type="text" placeholder="Search games...">
-
-  <a href="#home">Home</a>
-  <a href="#games">All Games</a>
-  <a href="#support">Support</a>
-  <a href="#contact">Reach Me</a>
 </div>
   <header>
     <h1>DIGITAL GAMING</h1>
