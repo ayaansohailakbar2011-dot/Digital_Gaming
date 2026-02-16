@@ -68,13 +68,13 @@
     </a>
   </div>
 
-<!-- WW 2K 25 -->
+<!-- WW 2K 26 -->
   <div style="margin-bottom:30px;">
-    <h3>WW 2K 25 </h3>
-    <img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/7a241228-0370-4454-9885-07d9f06dcce7" />
+    <h3>WW 2K 26 </h3>
+    <img width="200" height="252" alt="image" src="https://github.com/user-attachments/assets/95b46938-c0a9-4b75-93ef-4f948d20f04f" />
     <p>Price: <b>PKR 5,000</b></p>
      <p style="color: green; font-weight: bold;">AVAILABLE</p>
-    <a href="https://wa.me/923292417779?text=Hi%20I%20want%20to%20buy%20WW 2K 25"
+    <a href="https://wa.me/923292417779?text=Hi%20I%20want%20to%20buy%20WW 2K 26"
        target="_blank"
        style="background:#25D366; color:white; padding:10px 22px;
        text-decoration:none; border-radius:5px; display:inline-block;">
