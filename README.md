@@ -59,7 +59,7 @@
     <h3>FC 26 </h3>
     <img width="350" height="400" alt="image" src="https://github.com/user-attachments/assets/6b2d88a6-a8f3-48a3-8d0c-577642efd7bd" />
     <p>Price: <b>PKR 4,500</b></p>
-     <p style="color: green; font-weight: bold;">AVAILABLE</p>
+     <p style="color: RED; font-weight: bold;">SOLD OUT </p>
     <a href="https://wa.me/923292417779?text=Hi%20I%20want%20to%20buy%20FC 26"
        target="_blank"
        style="background:#25D366; color:white; padding:10px 22px;
